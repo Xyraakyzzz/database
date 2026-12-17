@@ -1,0 +1,1232 @@
+[
+    {
+        "flag": "AF",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Afghanistan_(2013%E2%80%932021).svg?width=200",
+        "name": "Afganistan"
+    },
+    {
+        "flag": "ZA",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_South_Africa.svg?width=200",
+        "name": "Afrika Selatan"
+    },
+    {
+        "flag": "CF",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_the_Central_African_Republic.svg?width=200",
+        "name": "Afrika Tengah"
+    },
+    {
+        "flag": "AX",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_%C3%85land.svg?width=200",
+        "name": "Åland"
+    },
+    {
+        "flag": "AL",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Albania.svg?width=200",
+        "name": "Albania"
+    },
+    {
+        "flag": "DZ",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Algeria.svg?width=200",
+        "name": "Aljazair"
+    },
+    {
+        "flag": "US",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_the_United_States.svg?width=200",
+        "name": "Amerika Serikat"
+    },
+    {
+        "flag": "AD",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Andorra.svg?width=200",
+        "name": "Andorra"
+    },
+    {
+        "flag": "AO",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Angola.svg?width=200",
+        "name": "Angola"
+    },
+    {
+        "flag": "AI",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Anguilla.svg?width=200",
+        "name": "Anguilla"
+    },
+    {
+        "flag": "AQ",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Proposed_flag_of_Antarctica_(Graham_Bartram).svg?width=200",
+        "name": "Antarktika"
+    },
+    {
+        "flag": "AG",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Antigua_and_Barbuda.svg?width=200",
+        "name": "Antigua dan Barbuda"
+    },
+    {
+        "flag": "AN",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_the_Netherlands_Antilles_(1986%E2%80%932010).svg?width=200",
+        "name": "Antillen Belanda"
+    },
+    {
+        "flag": "SA",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Saudi_Arabia.svg?width=200",
+        "name": "Arab Saudi"
+    },
+    {
+        "flag": "AR",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Argentina.svg?width=200",
+        "name": "Argentina"
+    },
+    {
+        "flag": "AM",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Armenia.svg?width=200",
+        "name": "Armenia"
+    },
+    {
+        "flag": "AW",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Aruba.svg?width=200",
+        "name": "Aruba"
+    },
+    {
+        "flag": "AU",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Australia.svg?width=200",
+        "name": "Australia"
+    },
+    {
+        "flag": "AT",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Austria.svg?width=200",
+        "name": "Austria"
+    },
+    {
+        "flag": "AZ",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Azerbaijan.svg?width=200",
+        "name": "Azerbaijan"
+    },
+    {
+        "flag": "BS",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_the_Bahamas.svg?width=200",
+        "name": "Bahama"
+    },
+    {
+        "flag": "BH",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Bahrain.svg?width=200",
+        "name": "Bahrain"
+    },
+    {
+        "flag": "BD",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Bangladesh.svg?width=200",
+        "name": "Bangladesh"
+    },
+    {
+        "flag": "BB",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Barbados.svg?width=200",
+        "name": "Barbados"
+    },
+    {
+        "flag": "NL",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_the_Netherlands.svg?width=200",
+        "name": "Belanda"
+    },
+    {
+        "flag": "BY",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Belarus.svg?width=200",
+        "name": "Belarus"
+    },
+    {
+        "flag": "BE",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Belgium_(civil).svg?width=200",
+        "name": "Belgia"
+    },
+    {
+        "flag": "BZ",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Belize.svg?width=200",
+        "name": "Belize"
+    },
+    {
+        "flag": "BJ",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Benin.svg?width=200",
+        "name": "Benin"
+    },
+    {
+        "flag": "BM",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Bermuda.svg?width=200",
+        "name": "Bermuda"
+    },
+    {
+        "flag": "BT",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Bhutan.svg?width=200",
+        "name": "Bhutan"
+    },
+    {
+        "flag": "BO",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Bolivia.svg?width=200",
+        "name": "Bolivia"
+    },
+    {
+        "flag": "BA",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Bosnia_and_Herzegovina.svg?width=200",
+        "name": "Bosnia dan Herzegovina"
+    },
+    {
+        "flag": "BW",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Botswana.svg?width=200",
+        "name": "Botswana"
+    },
+    {
+        "flag": "BV",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Norway.svg?width=200",
+        "name": "Bouvet"
+    },
+    {
+        "flag": "BR",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Brazil.svg?width=200",
+        "name": "Brasil"
+    },
+    {
+        "flag": "GB",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_the_United_Kingdom.svg?width=200",
+        "name": "Britania Raya"
+    },
+    {
+        "flag": "BN",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Brunei.svg?width=200",
+        "name": "Brunei"
+    },
+    {
+        "flag": "BG",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Bulgaria.svg?width=200",
+        "name": "Bulgaria"
+    },
+    {
+        "flag": "BF",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Burkina_Faso.svg?width=200",
+        "name": "Burkina Faso"
+    },
+    {
+        "flag": "BI",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Burundi.svg?width=200",
+        "name": "Burundi"
+    },
+    {
+        "flag": "KY",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_the_Cayman_Islands.svg?width=200",
+        "name": "Cayman"
+    },
+    {
+        "flag": "TD",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Chad.svg?width=200",
+        "name": "Chad"
+    },
+    {
+        "flag": "CZ",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_the_Czech_Republic.svg?width=200",
+        "name": "Ceko"
+    },
+    {
+        "flag": "CL",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Chile.svg?width=200",
+        "name": "Chili"
+    },
+    {
+        "flag": "CC",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_the_Cocos_(Keeling)_Islands.svg?width=200",
+        "name": "Cocos (Keeling)"
+    },
+    {
+        "flag": "CK",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_the_Cook_Islands.svg?width=200",
+        "name": "Cook"
+    },
+    {
+        "flag": "DK",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Denmark.svg?width=200",
+        "name": "Denmark"
+    },
+    {
+        "flag": "DJ",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Djibouti.svg?width=200",
+        "name": "Djibouti"
+    },
+    {
+        "flag": "DM",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Dominica.svg?width=200",
+        "name": "Dominika"
+    },
+    {
+        "flag": "DO",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_the_Dominican_Republic.svg?width=200",
+        "name": "Dominika"
+    },
+    {
+        "flag": "EC",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Ecuador.svg?width=200",
+        "name": "Ekuador"
+    },
+    {
+        "flag": "SV",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_El_Salvador.svg?width=200",
+        "name": "El Salvador"
+    },
+    {
+        "flag": "ER",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Eritrea.svg?width=200",
+        "name": "Eritrea"
+    },
+    {
+        "flag": "EE",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Estonia.svg?width=200",
+        "name": "Estonia"
+    },
+    {
+        "flag": "SZ",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Eswatini.svg?width=200",
+        "name": "Eswatini"
+    },
+    {
+        "flag": "ET",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Ethiopia.svg?width=200",
+        "name": "Ethiopia"
+    },
+    {
+        "flag": "FK",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_the_Falkland_Islands.svg?width=200",
+        "name": "Falkland"
+    },
+    {
+        "flag": "FO",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_the_Faroe_Islands.svg?width=200",
+        "name": "Faroe"
+    },
+    {
+        "flag": "FJ",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Fiji.svg?width=200",
+        "name": "Fiji"
+    },
+    {
+        "flag": "PH",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_the_Philippines.svg?width=200",
+        "name": "Filipina"
+    },
+    {
+        "flag": "FI",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Finland.svg?width=200",
+        "name": "Finlandia"
+    },
+    {
+        "flag": "GA",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Gabon.svg?width=200",
+        "name": "Gabon"
+    },
+    {
+        "flag": "GM",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_The_Gambia.svg?width=200",
+        "name": "Gambia"
+    },
+    {
+        "flag": "GE",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Georgia.svg?width=200",
+        "name": "Georgia"
+    },
+    {
+        "flag": "GS",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_South_Georgia_and_the_South_Sandwich_Islands.svg?width=200",
+        "name": "Georgia Selatan dan Kepulauan Sandwich Selatan"
+    },
+    {
+        "flag": "GH",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Ghana.svg?width=200",
+        "name": "Ghana"
+    },
+    {
+        "flag": "GI",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Gibraltar.svg?width=200",
+        "name": "Gibraltar"
+    },
+    {
+        "flag": "GL",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Greenland.svg?width=200",
+        "name": "Greenland"
+    },
+    {
+        "flag": "GD",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Grenada.svg?width=200",
+        "name": "Grenada"
+    },
+    {
+        "flag": "GP",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_France.svg?width=200",
+        "name": "Guadeloupe"
+    },
+    {
+        "flag": "GU",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Guam.svg?width=200",
+        "name": "Guam"
+    },
+    {
+        "flag": "GT",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Guatemala.svg?width=200",
+        "name": "Guatemala"
+    },
+    {
+        "flag": "GG",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Guernsey.svg?width=200",
+        "name": "Guernsey"
+    },
+    {
+        "flag": "GN",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Guinea.svg?width=200",
+        "name": "Guinea"
+    },
+    {
+        "flag": "GW",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Guinea-Bissau.svg?width=200",
+        "name": "Guinea-Bissau"
+    },
+    {
+        "flag": "GQ",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Equatorial_Guinea.svg?width=200",
+        "name": "Guinea Khatulistiwa"
+    },
+    {
+        "flag": "GY",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Guyana.svg?width=200",
+        "name": "Guyana"
+    },
+    {
+        "flag": "GF",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_France.svg?width=200",
+        "name": "Guyana Prancis"
+    },
+    {
+        "flag": "HT",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Haiti.svg?width=200",
+        "name": "Haiti"
+    },
+    {
+        "flag": "HM",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Australia.svg?width=200",
+        "name": "Heard dan Kepulauan McDonald"
+    },
+    {
+        "flag": "HN",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Honduras_(2008_Olympics).svg?width=200",
+        "name": "Honduras"
+    },
+    {
+        "flag": "HK",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Hong_Kong.svg?width=200",
+        "name": "Hong Kong"
+    },
+    {
+        "flag": "HU",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Hungary.svg?width=200",
+        "name": "Hongaria"
+    },
+    {
+        "flag": "IS",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Iceland.svg?width=200",
+        "name": "Islandia"
+    },
+    {
+        "flag": "IN",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_India.svg?width=200",
+        "name": "India"
+    },
+    {
+        "flag": "ID",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Indonesia.svg?width=200",
+        "name": "Indonesia"
+    },
+    {
+        "flag": "IQ",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Iraq.svg?width=200",
+        "name": "Irak"
+    },
+    {
+        "flag": "IR",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Iran.svg?width=200",
+        "name": "Iran"
+    },
+    {
+        "flag": "IE",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Ireland.svg?width=200",
+        "name": "Irlandia"
+    },
+    {
+        "flag": "IL",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Israel.svg?width=200",
+        "name": "Israel"
+    },
+    {
+        "flag": "IT",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Italy.svg?width=200",
+        "name": "Italia"
+    },
+    {
+        "flag": "JM",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Jamaica.svg?width=200",
+        "name": "Jamaika"
+    },
+    {
+        "flag": "JP",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Japan.svg?width=200",
+        "name": "Jepang"
+    },
+    {
+        "flag": "DE",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Germany.svg?width=200",
+        "name": "Jerman"
+    },
+    {
+        "flag": "JE",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Jersey.svg?width=200",
+        "name": "Jersey"
+    },
+    {
+        "flag": "NC",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flags_of_New_Caledonia.svg?width=200",
+        "name": "Kaledonia Baru"
+    },
+    {
+        "flag": "KH",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Cambodia.svg?width=200",
+        "name": "Kamboja"
+    },
+    {
+        "flag": "CM",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Cameroon.svg?width=200",
+        "name": "Kamerun"
+    },
+    {
+        "flag": "CA",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Canada.svg?width=200",
+        "name": "Kanada"
+    },
+    {
+        "flag": "KZ",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Kazakhstan.svg?width=200",
+        "name": "Kazakhstan"
+    },
+    {
+        "flag": "KE",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Kenya.svg?width=200",
+        "name": "Kenya"
+    },
+    {
+        "flag": "KI",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Kiribati.svg?width=200",
+        "name": "Kiribati"
+    },
+    {
+        "flag": "KG",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Kyrgyzstan.svg?width=200",
+        "name": "Kirgizstan"
+    },
+    {
+        "flag": "CO",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Colombia.svg?width=200",
+        "name": "Kolombia"
+    },
+    {
+        "flag": "KM",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_the_Comoros.svg?width=200",
+        "name": "Komoro"
+    },
+    {
+        "flag": "CG",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_the_Republic_of_the_Congo.svg?width=200",
+        "name": "Kongo"
+    },
+    {
+        "flag": "CD",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_the_Democratic_Republic_of_the_Congo.svg?width=200",
+        "name": "Kongo"
+    },
+    {
+        "flag": "KR",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_South_Korea.svg?width=200",
+        "name": "Korea"
+    },
+    {
+        "flag": "KP",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_North_Korea.svg?width=200",
+        "name": "Korea"
+    },
+    {
+        "flag": "CR",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Costa_Rica.svg?width=200",
+        "name": "Kosta Rika"
+    },
+    {
+        "flag": "HR",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Croatia.svg?width=200",
+        "name": "Kroasia"
+    },
+    {
+        "flag": "CU",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Cuba.svg?width=200",
+        "name": "Kuba"
+    },
+    {
+        "flag": "KW",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Kuwait.svg?width=200",
+        "name": "Kuwait"
+    },
+    {
+        "flag": "LA",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Laos.svg?width=200",
+        "name": "Laos"
+    },
+    {
+        "flag": "LV",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Latvia.svg?width=200",
+        "name": "Latvia"
+    },
+    {
+        "flag": "LB",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Lebanon.svg?width=200",
+        "name": "Lebanon"
+    },
+    {
+        "flag": "LS",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Lesotho.svg?width=200",
+        "name": "Lesotho"
+    },
+    {
+        "flag": "LR",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Liberia.svg?width=200",
+        "name": "Liberia"
+    },
+    {
+        "flag": "LY",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Libya.svg?width=200",
+        "name": "Libya"
+    },
+    {
+        "flag": "LI",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Liechtenstein.svg?width=200",
+        "name": "Liechtenstein"
+    },
+    {
+        "flag": "LT",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Lithuania.svg?width=200",
+        "name": "Lituania"
+    },
+    {
+        "flag": "LU",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Luxembourg.svg?width=200",
+        "name": "Luksemburg"
+    },
+    {
+        "flag": "MO",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Macau.svg?width=200",
+        "name": "Makau"
+    },
+    {
+        "flag": "MK",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_North_Macedonia.svg?width=200",
+        "name": "Makedonia"
+    },
+    {
+        "flag": "MG",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Madagascar.svg?width=200",
+        "name": "Madagaskar"
+    },
+    {
+        "flag": "MW",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Malawi.svg?width=200",
+        "name": "Malawi"
+    },
+    {
+        "flag": "MY",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Malaysia.svg?width=200",
+        "name": "Malaysia"
+    },
+    {
+        "flag": "MV",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Maldives.svg?width=200",
+        "name": "Maladewa"
+    },
+    {
+        "flag": "ML",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Mali.svg?width=200",
+        "name": "Mali"
+    },
+    {
+        "flag": "MT",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Malta.svg?width=200",
+        "name": "Malta"
+    },
+    {
+        "flag": "IM",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_the_Isle_of_Mann.svg?width=200",
+        "name": "Man"
+    },
+    {
+        "flag": "MP",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_the_Northern_Mariana_Islands.svg?width=200",
+        "name": "Mariana Utara"
+    },
+    {
+        "flag": "MA",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Morocco.svg?width=200",
+        "name": "Maroko"
+    },
+    {
+        "flag": "MH",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_the_Marshall_Islands.svg?width=200",
+        "name": "Marshall"
+    },
+    {
+        "flag": "MQ",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_France.svg?width=200",
+        "name": "Martinik"
+    },
+    {
+        "flag": "MR",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Mauritania.svg?width=200",
+        "name": "Mauritania"
+    },
+    {
+        "flag": "MU",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Mauritius.svg?width=200",
+        "name": "Mauritius"
+    },
+    {
+        "flag": "YT",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_France.svg?width=200",
+        "name": "Mayotte"
+    },
+    {
+        "flag": "MX",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Mexico.svg?width=200",
+        "name": "Meksiko"
+    },
+    {
+        "flag": "FM",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_the_Federated_States_of_Micronesia.svg?width=200",
+        "name": "Mikronesia"
+    },
+    {
+        "flag": "MD",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Moldova.svg?width=200",
+        "name": "Moldova"
+    },
+    {
+        "flag": "EG",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Egypt.svg?width=200",
+        "name": "Mesir"
+    },
+    {
+        "flag": "MC",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Monaco.svg?width=200",
+        "name": "Monako"
+    },
+    {
+        "flag": "UM",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_the_United_States.svg?width=200",
+        "name": "Kepulauan Terluar Kecil Amerika Serikat"
+    },
+    {
+        "flag": "MN",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Mongolia.svg?width=200",
+        "name": "Mongolia"
+    },
+    {
+        "flag": "ME",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Montenegro.svg?width=200",
+        "name": "Montenegro"
+    },
+    {
+        "flag": "MS",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Montserrat.svg?width=200",
+        "name": "Montserrat"
+    },
+    {
+        "flag": "MZ",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Mozambique.svg?width=200",
+        "name": "Mozambik"
+    },
+    {
+        "flag": "MM",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Myanmar.svg?width=200",
+        "name": "Myanmar"
+    },
+    {
+        "flag": "NA",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Namibia.svg?width=200",
+        "name": "Namibia"
+    },
+    {
+        "flag": "NR",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Nauru.svg?width=200",
+        "name": "Nauru"
+    },
+    {
+        "flag": "CX",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Christmas_Island.svg?width=200",
+        "name": "Natal"
+    },
+    {
+        "flag": "NP",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Nepal.svg?width=200",
+        "name": "Nepal"
+    },
+    {
+        "flag": "NI",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Nicaragua.svg?width=200",
+        "name": "Nikaragua"
+    },
+    {
+        "flag": "NE",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Niger.svg?width=200",
+        "name": "Niger"
+    },
+    {
+        "flag": "NG",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Nigeria.svg?width=200",
+        "name": "Nigeria"
+    },
+    {
+        "flag": "NU",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Niue.svg?width=200",
+        "name": "Niue"
+    },
+    {
+        "flag": "NF",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Norfolk_Island.svg?width=200",
+        "name": "Norfolk"
+    },
+    {
+        "flag": "NO",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Norway.svg?width=200",
+        "name": "Norwegia"
+    },
+    {
+        "flag": "OM",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Oman.svg?width=200",
+        "name": "Oman"
+    },
+    {
+        "flag": "PK",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Pakistan.svg?width=200",
+        "name": "Pakistan"
+    },
+    {
+        "flag": "PW",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Palau.svg?width=200",
+        "name": "Palau"
+    },
+    {
+        "flag": "PS",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Palestine.svg?width=200",
+        "name": "Palestina"
+    },
+    {
+        "flag": "PA",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Panama.svg?width=200",
+        "name": "Panama"
+    },
+    {
+        "flag": "CI",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_C%C3%B4te_d%27Ivoire.svg?width=200",
+        "name": "Pantai Gading"
+    },
+    {
+        "flag": "PG",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Papua_New_Guinea.svg?width=200",
+        "name": "Papua Nugini"
+    },
+    {
+        "flag": "PY",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Paraguay.svg?width=200",
+        "name": "Paraguay"
+    },
+    {
+        "flag": "FR",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_France.svg?width=200",
+        "name": "Prancis"
+    },
+    {
+        "flag": "TF",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_the_French_Southern_and_Antarctic_Lands.svg?width=200",
+        "name": "Prancis Selatan"
+    },
+    {
+        "flag": "PE",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Peru.svg?width=200",
+        "name": "Peru"
+    },
+    {
+        "flag": "PN",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_the_Pitcairn_Islands.svg?width=200",
+        "name": "Pitcairn"
+    },
+    {
+        "flag": "PL",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Poland.svg?width=200",
+        "name": "Polandia"
+    },
+    {
+        "flag": "PF",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_French_Polynesia.svg?width=200",
+        "name": "Polinesia Prancis"
+    },
+    {
+        "flag": "PT",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Portugal.svg?width=200",
+        "name": "Portugal"
+    },
+    {
+        "flag": "PR",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Puerto_Rico.svg?width=200",
+        "name": "Puerto Riko"
+    },
+    {
+        "flag": "QA",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Qatar.svg?width=200",
+        "name": "Qatar"
+    },
+    {
+        "flag": "RE",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_France.svg?width=200",
+        "name": "Réunion"
+    },
+    {
+        "flag": "RO",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Romania.svg?width=200",
+        "name": "Rumania"
+    },
+    {
+        "flag": "RU",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Russia.svg?width=200",
+        "name": "Rusia"
+    },
+    {
+        "flag": "RW",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Rwanda.svg?width=200",
+        "name": "Rwanda"
+    },
+    {
+        "flag": "EH",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_the_Sahrawi_Arab_Democratic_Republic.svg?width=200",
+        "name": "Sahara Barat"
+    },
+    {
+        "flag": "BL",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_France.svg?width=200",
+        "name": "Saint-Barthélemy"
+    },
+    {
+        "flag": "SH",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Saint_Helena.svg?width=200",
+        "name": "Saint Helena"
+    },
+    {
+        "flag": "KN",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Saint_Kitts_and_Nevis.svg?width=200",
+        "name": "Saint Kitts dan Nevis"
+    },
+    {
+        "flag": "LC",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Saint_Lucia.svg?width=200",
+        "name": "Saint Lucia"
+    },
+    {
+        "flag": "MF",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_France.svg?width=200",
+        "name": "Saint Martin (Prancis)"
+    },
+    {
+        "flag": "PM",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_France.svg?width=200",
+        "name": "Saint Pierre dan Miquelon"
+    },
+    {
+        "flag": "VC",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Saint_Vincent_and_the_Grenadines.svg?width=200",
+        "name": "Saint Vincent dan Grenadines"
+    },
+    {
+        "flag": "WS",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Samoa.svg?width=200",
+        "name": "Samoa"
+    },
+    {
+        "flag": "AS",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_American_Samoa.svg?width=200",
+        "name": "Samoa Amerika"
+    },
+    {
+        "flag": "IO",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_the_Commissioner_of_the_British_Indian_Ocean_Territory.svg?width=200",
+        "name": "Samudra Hindia Britania"
+    },
+    {
+        "flag": "SM",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_San_Marino.svg?width=200",
+        "name": "San Marino"
+    },
+    {
+        "flag": "ST",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Sao_Tome_and_Principe.svg?width=200",
+        "name": "Sao Tome dan Principe"
+    },
+    {
+        "flag": "NZ",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_New_Zealand.svg?width=200",
+        "name": "Selandia Baru"
+    },
+    {
+        "flag": "SN",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Senegal.svg?width=200",
+        "name": "Senegal"
+    },
+    {
+        "flag": "RS",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Serbia.svg?width=200",
+        "name": "Serbia"
+    },
+    {
+        "flag": "SC",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Seychelles.svg?width=200",
+        "name": "Seychelles"
+    },
+    {
+        "flag": "SL",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Sierra_Leone.svg?width=200",
+        "name": "Sierra Leone"
+    },
+    {
+        "flag": "SG",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Singapore.svg?width=200",
+        "name": "Singapura"
+    },
+    {
+        "flag": "CY",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Cyprus.svg?width=200",
+        "name": "Siprus"
+    },
+    {
+        "flag": "SI",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Slovenia.svg?width=200",
+        "name": "Slovenia"
+    },
+    {
+        "flag": "SK",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Slovakia.svg?width=200",
+        "name": "Slowakia"
+    },
+    {
+        "flag": "SB",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_the_Solomon_Islands.svg?width=200",
+        "name": "Solomon"
+    },
+    {
+        "flag": "SO",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Somalia.svg?width=200",
+        "name": "Somalia"
+    },
+    {
+        "flag": "ES",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Spain.svg?width=200",
+        "name": "Spanyol"
+    },
+    {
+        "flag": "LK",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Sri_Lanka.svg?width=200",
+        "name": "Sri Lanka"
+    },
+    {
+        "flag": "SD",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Sudan.svg?width=200",
+        "name": "Sudan"
+    },
+    {
+        "flag": "SY",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_the_United_Arab_Republic_(1958%E2%80%931971).svg?width=200",
+        "name": "Suriah"
+    },
+    {
+        "flag": "SR",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Suriname.svg?width=200",
+        "name": "Suriname"
+    },
+    {
+        "flag": "SJ",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Norway.svg?width=200",
+        "name": "Svalbard dan Jan Mayen"
+    },
+    {
+        "flag": "SE",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Sweden.svg?width=200",
+        "name": "Swedia"
+    },
+    {
+        "flag": "CH",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Switzerland.svg?width=200",
+        "name": "Swiss"
+    },
+    {
+        "flag": "TW",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_the_Republic_of_China.svg?width=200",
+        "name": "Taiwan"
+    },
+    {
+        "flag": "TJ",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Tajikistan.svg?width=200",
+        "name": "Tajikistan"
+    },
+    {
+        "flag": "CV",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Cape_Verde.svg?width=200",
+        "name": "Tanjung Verde"
+    },
+    {
+        "flag": "TZ",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Tanzania.svg?width=200",
+        "name": "Tanzania"
+    },
+    {
+        "flag": "TH",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Thailand.svg?width=200",
+        "name": "Thailand"
+    },
+    {
+        "flag": "TL",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_East_Timor.svg?width=200",
+        "name": "Timor Leste"
+    },
+    {
+        "flag": "CN",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_the_People%27s_Republic_of_China.svg?width=200",
+        "name": "Tiongkok"
+    },
+    {
+        "flag": "TG",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Togo.svg?width=200",
+        "name": "Togo"
+    },
+    {
+        "flag": "TK",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Tokelau.svg?width=200",
+        "name": "Tokelau"
+    },
+    {
+        "flag": "TO",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Tonga.svg?width=200",
+        "name": "Tonga"
+    },
+    {
+        "flag": "TT",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Trinidad_and_Tobago.svg?width=200",
+        "name": "Trinidad dan Tobago"
+    },
+    {
+        "flag": "TN",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Tunisia.svg?width=200",
+        "name": "Tunisia"
+    },
+    {
+        "flag": "TR",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Turkey.svg?width=200",
+        "name": "Turki"
+    },
+    {
+        "flag": "TM",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Turkmenistan.svg?width=200",
+        "name": "Turkmenistan"
+    },
+    {
+        "flag": "TC",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_the_Turks_and_Caicos_Islands.svg?width=200",
+        "name": "Turks dan Caicos"
+    },
+    {
+        "flag": "TV",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Tuvalu.svg?width=200",
+        "name": "Tuvalu"
+    },
+    {
+        "flag": "UG",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Uganda.svg?width=200",
+        "name": "Uganda"
+    },
+    {
+        "flag": "UA",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Ukraine.svg?width=200",
+        "name": "Ukraina"
+    },
+    {
+        "flag": "AE",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_the_United_Arab_Emirates.svg?width=200",
+        "name": "Uni Emirat Arab"
+    },
+    {
+        "flag": "UY",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Uruguay.svg?width=200",
+        "name": "Uruguay"
+    },
+    {
+        "flag": "UZ",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Uzbekistan.svg?width=200",
+        "name": "Uzbekistan"
+    },
+    {
+        "flag": "VU",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Vanuatu.svg?width=200",
+        "name": "Vanuatu"
+    },
+    {
+        "flag": "VA",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_the_Vatican_City.svg?width=200",
+        "name": "Vatikan"
+    },
+    {
+        "flag": "VE",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Venezuela.svg?width=200",
+        "name": "Venezuela"
+    },
+    {
+        "flag": "VN",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Vietnam.svg?width=200",
+        "name": "Vietnam"
+    },
+    {
+        "flag": "VI",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_the_United_States_Virgin_Islands.svg?width=200",
+        "name": "Virgin Amerika Serikat"
+    },
+    {
+        "flag": "VG",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_the_British_Virgin_Islands.svg?width=200",
+        "name": "Virgin Britania Raya"
+    },
+    {
+        "flag": "WF",
+        "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Flag_of_Wallis_and_Futuna.svg/250px-Flag_of_Wallis_and_Futuna.svg.png",
+        "name": "Wallis dan Futuna"
+    },
+    {
+        "flag": "YE",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Yemen.svg?width=200",
+        "name": "Yaman"
+    },
+    {
+        "flag": "JO",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Jordan.svg?width=200",
+        "name": "Yordania"
+    },
+    {
+        "flag": "GR",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Greece.svg?width=200",
+        "name": "Yunani"
+    },
+    {
+        "flag": "ZM",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Zambia.svg?width=200",
+        "name": "Zambia"
+    },
+    {
+        "flag": "ZW",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Zimbabwe.svg?width=200",
+        "name": "Zimbabwe"
+    }
+]
